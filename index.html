@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trigo &amp; Torra | Padaria e café de bairro</title>
+  <meta name="description" content="Pão quente saindo do forno várias vezes ao dia, café coado, bolos e salgados. Veja a fornada do dia, o cardápio e faça sua encomenda pelo WhatsApp." />
+  <meta name="theme-color" content="#5b382d" />
+  <meta name="robots" content="index,follow" />
+  <meta property="og:image" content="./imagens/og-image.jpg" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta name="twitter:title" content="Trigo &amp; Torra | Padaria e café de bairro" />
+  <meta name="twitter:description" content="Pão quente, café coado e encomendas sob medida." />
+  <meta name="twitter:image" content="./imagens/og-image.jpg" />
+  
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta property="og:title" content="Trigo &amp; Torra | Padaria e café de bairro" />
+  <meta property="og:description" content="Pão quente saindo do forno várias vezes ao dia, café coado, bolos e salgados." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="" />
+  <link rel="icon" type="image/svg+xml" href="./imagens/favicon.svg" />
+  <link rel="apple-touch-icon" href="./imagens/apple-touch-icon.png" />
+  <link rel="stylesheet" href="./css/style.css" />
+  <script src="./config.js" defer></script>
+  <script src="./js/main.js" defer></script>
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="topo">
+    <div class="wrap topo-in">
+      <a class="marca" href="#inicio" aria-label="Página inicial"><img data-business-logo src="./imagens/logo.svg" alt="Trigo &amp; Torra" width="190" height="48" /></a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav id="menu" aria-label="Menu principal">
+        <ul>
+          <li><a href="#fornada">Fornada do dia</a></li>
+          <li><a href="#cardapio">Cardápio</a></li>
+          <li><a href="#combos">Combos</a></li>
+          <li><a href="#sobre">Sobre nós</a></li>
+          <li><a href="#encomendas">Encomendas</a></li>
+          <li><a href="#visite">Onde estamos</a></li>
+        </ul>
+        <a class="btn btn-manteiga btn-menu" data-wa data-msg="Olá! Vim pelo site e queria fazer um pedido." href="#encomendas">Pedir no WhatsApp</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+      <div class="wrap hero-in">
+        <div class="hero-texto">
+          <p class="status" id="status" role="status"><span class="ponto" aria-hidden="true"></span><span id="status-texto">Confira nosso horário</span></p>
+          <h1 data-business-slogan>Pão quente de manhã. Café coado o dia inteiro.</h1>
+          <p class="hero-sub" data-business-description>Padaria e cafeteria de bairro. Fermentação lenta, café de pequenos produtores e uma fornada nova a cada poucas horas.</p>
+          <div class="hero-acoes">
+            <a class="btn btn-manteiga" href="#fornada">Ver a fornada de hoje</a>
+            <a class="btn btn-vazado" href="#cardapio">Abrir o cardápio</a>
+          </div>
+        </div>
+        <div class="hero-arte">
+          <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&amp;fit=crop&amp;w=1100&amp;q=85" alt="Pães artesanais recém-assados sobre uma bancada de padaria" fetchpriority="high" />
+          <span class="foto-selo">Feito com tempo<br />e bons ingredientes</span>
+        </div>
+      </div>
+    </section>
+    <div class="faixa-azulejo" aria-hidden="true"></div>
+
+    <section class="galeria wrap" aria-label="Um pouco da nossa vitrine">
+      <figure><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Café sendo preparado em uma cafeteria" loading="lazy" /><figcaption>Café passado na hora</figcaption></figure>
+      <figure><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Pães artesanais dourados" loading="lazy" /><figcaption>Pães de fermentação lenta</figcaption></figure>
+      <figure><img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&amp;fit=crop&amp;w=700&amp;q=80" alt="Bolos e doces na vitrine" loading="lazy" /><figcaption>Doces feitos na casa</figcaption></figure>
+    </section>
+
+    <!-- FORNADA DO DIA -->
+    <section class="bloco" id="fornada" aria-labelledby="t-fornada">
+      <div class="wrap">
+        <div class="cab-secao">
+          <h2 id="t-fornada">Fornada do dia</h2>
+          <p>Cada fornada sai em um horário. Marcamos a próxima para você chegar com o pão ainda quente.</p>
+        </div>
+        <ol class="fornadas" id="fornadas" aria-live="polite"></ol>
+      </div>
+    </section>
+
+    <!-- CARDÁPIO -->
+    <section class="bloco bloco-manteiga" id="cardapio" aria-labelledby="t-cardapio">
+      <div class="wrap">
+        <div class="cab-secao">
+          <h2 id="t-cardapio">Cardápio</h2>
+          <p>Preços de exemplo. O cardápio completo muda conforme a estação.</p>
+        </div>
+        <div class="abas" id="abas-cardapio" role="tablist" aria-label="Categorias do cardápio"></div>
+        <div id="paineis-cardapio"></div>
+      </div>
+    </section>
+
+    <!-- COMBOS -->
+    <section class="bloco" id="combos" aria-labelledby="t-combos">
+      <div class="wrap">
+        <div class="cab-secao">
+          <h2 id="t-combos">Combos para cada hora do dia</h2>
+          <p>Montados para quem quer resolver a refeição sem pensar muito.</p>
+        </div>
+        <ul class="combos" id="lista-combos"></ul>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section class="bloco bloco-azul" id="sobre" aria-labelledby="t-sobre">
+      <div class="wrap sobre">
+        <div class="sobre-texto">
+          <h2 id="historia-titulo">Uma padaria que conhece o freguês pelo nome</h2>
+          <div id="historia-texto"><p>Conte aqui a história real do estabelecimento.</p></div>
+        </div>
+        <dl class="principios">
+          <div><dt>Fermentação lenta</dt><dd>A massa descansa até 24 horas. O sabor é melhor e o pão dura mais.</dd></div>
+          <div><dt>Café de produtor</dt><dd>Grãos de pequenas fazendas, torrados toda semana, moídos na hora.</dd></div>
+          <div><dt>Ingredientes simples</dt><dd>Farinha, água, sal, fermento e tempo. Sem aditivos na massa.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- DEPOIMENTOS -->
+    <section class="bloco" aria-labelledby="t-dep">
+      <div class="wrap">
+        <div class="cab-secao"><h2 id="t-dep">Quem passa por aqui, volta</h2><p>Exemplos de conteúdo para personalização. Substitua por avaliações reais antes de publicar para um cliente.</p></div>
+        <div class="depoimentos">
+          <figure><blockquote><p>O pão de queijo das dez é o melhor que já comi. Marquei a reunião da equipe aqui só por causa dele.</p></blockquote><figcaption>Marina, moradora do bairro</figcaption></figure>
+          <figure><blockquote><p>Encomendei o bolo de aniversário da minha filha pelo WhatsApp e foi tudo muito simples. Chegou lindo e no horário.</p></blockquote><figcaption>Rafael, cliente desde 2019</figcaption></figure>
+          <figure><blockquote><p>Café bom, mesa disponível e wi-fi que funciona. Virou meu escritório às quartas-feiras.</p></blockquote><figcaption>Camila, designer</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ENCOMENDAS -->
+    <section class="bloco bloco-manteiga" id="encomendas" aria-labelledby="t-enc">
+      <div class="wrap encomenda">
+        <div class="encomenda-texto">
+          <h2 id="t-enc">Encomende pelo WhatsApp</h2>
+          <p>Bolos de aniversário, caixas de salgados, cestas de café da manhã e pães para eventos. Preencha ao lado e o pedido já chega pronto na nossa conversa.</p>
+          <p class="aviso">Pedimos antecedência de 2 dias para bolos e 1 dia para salgados.</p>
+        </div>
+        <form class="form" id="form-encomenda" novalidate>
+          <label for="f-nome">Seu nome</label>
+          <input id="f-nome" name="nome" type="text" autocomplete="name" required />
+          <label for="f-produto">O que você quer encomendar?</label>
+          <select id="f-produto" name="produto" required>
+            <option value="">Escolha uma opção</option>
+            <option>Bolo de aniversário</option>
+            <option>Caixa de salgados</option>
+            <option>Cesta de café da manhã</option>
+            <option>Pães para evento</option>
+            <option>Outro pedido</option>
+          </select>
+          <div class="form-linha">
+            <div><label for="f-data">Data da retirada</label><input id="f-data" name="data" type="date" required /></div>
+            <div><label for="f-qtd">Quantidade de pessoas</label><input id="f-qtd" name="qtd" type="number" min="1" inputmode="numeric" /></div>
+          </div>
+          <label for="f-obs">Detalhes do pedido</label>
+          <textarea id="f-obs" name="obs" rows="3" placeholder="Sabor, recheio, restrições alimentares..."></textarea>
+          <p class="erro" id="form-erro" role="alert" hidden>Preencha seu nome, o produto e a data para continuar.</p>
+          <button class="btn btn-azul btn-cheio" type="submit">Enviar pedido pelo WhatsApp</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- VISITE -->
+    <section class="bloco" id="visite" aria-labelledby="t-visite">
+      <div class="wrap">
+        <div class="cab-secao"><h2 id="t-visite">Onde estamos</h2></div>
+        <div class="visite">
+          <div class="visite-info">
+            <h3>Endereço</h3>
+            <address id="endereco-texto">Endereço a confirmar</address>
+            <a class="link-seta" id="link-mapa" href="#visite" target="_blank" rel="noopener" hidden>Abrir no Google Maps</a>
+            <h3>Horário de funcionamento</h3>
+            <table class="horarios">
+              <caption class="so-leitor">Horário de funcionamento</caption>
+              <tbody id="horarios-tabela"></tbody>
+            </table>
+            <h3>Fale com a gente</h3>
+            <p><a data-wa data-msg="Olá! Vim pelo site e tenho uma dúvida." href="#encomendas">WhatsApp</a> · <a id="telefone-link" href="#visite" hidden></a></p>
+          </div>
+          <div class="mapa" hidden>
+            <iframe id="mapa-embed" title="Mapa com a localização do estabelecimento" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="about:blank"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="wrap rodape-grade">
+      <div><h3 data-business-name>Trigo &amp; Torra</h3><p data-business-description>Padaria e cafeteria de bairro. Pão quente, café coado e encomendas sob medida.</p></div>
+      <div><h3>Siga a gente</h3>
+        <div class="social">
+          <a data-social="instagram" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.3"/></svg></a>
+          <a data-social="facebook" href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v8h4v-8h3l1-4h-4V8.5c0-.3.2-.5.5-.5z"/></svg></a>
+        </div>
+      </div>
+      <div><h3 data-credit-heading>Desenvolvido por</h3><p data-credit-name>Paula Oliveira</p>
+        <div class="social" data-credit-links>
+          <a href="https://github.com/paulaPSOx" target="_blank" rel="noopener" aria-label="GitHub de Paula Oliveira"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a>
+          <a href="https://www.linkedin.com/in/oliveiraspaula/" target="_blank" rel="noopener" aria-label="LinkedIn de Paula Oliveira"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 110-4.12 2.06 2.06 0 010 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <p class="copy wrap">&copy; <span id="ano">2026</span> <span data-business-name>Trigo &amp; Torra</span>. <span id="aviso-demonstracao">Site de demonstração: informações comerciais ilustrativas.</span></p>
+  </footer>
+
+  <a class="flutuante" data-wa data-msg="Olá! Vim pelo site e queria fazer um pedido." href="#encomendas" aria-label="Chamar no WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.200zm4.5-6.1c-.2-.1-1.500-.7-1.700-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.200-.300.200-.500.100a6.700 6.700 0 0 1-3.300-2.900c-.2-.4.200-.4.700-1.300.1-.2 0-.3 0-.5l-.8-1.900c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.300 3 3 0 0 0-.9 2.200 5.200 5.200 0 0 0 1.100 2.700 11.900 11.900 0 0 0 4.600 4c1.700.7 2.400.8 3.300.7.500-.1 1.700-.7 1.900-1.400.2-.7.2-1.200.2-1.400-.1-.1-.3-.2-.6-.3z"/></svg>
+  </a>
+</body>
+</html>

@@ -1,0 +1,4 @@
+# Modelo: substitua o domínio abaixo antes de publicar em produção.
+User-agent: *
+Allow: /
+# Sitemap: https://www.seudominio.com.br/sitemap.xml
